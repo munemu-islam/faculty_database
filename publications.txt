@@ -1,1 +1,52 @@
 TITLE|AUTHOR_SHORT_NAME|AUTHOR_ID|YEAR|TYPE
+Numerical investigation of heat exchanger performance|MHK|MEF-01|2024|Journal
+Turbulent flow behavior in micro-channels|AKF|MEF-02|2023|Conference
+Optimization of hybrid solar thermal systems|MAH|MEF-03|2025|Journal
+Transient analysis of finned heat sinks|MAR|MEF-04|2024|Journal
+Lean manufacturing adoption in SME environments|MAA|MEF-05|2022|Conference
+Large eddy simulation for wing-body interaction|SMMR|MEF-06|2024|Journal
+Automation strategies for precision milling|ABM|MEF-07|2023|Conference
+Design of a small-scale biomass gasifier|MSI|MEF-08|2025|Journal
+Human-robot collaboration for assembly lines|FAH|MEF-09|2024|Journal
+Characterization of metal matrix composites|KMAH|MEF-10|2023|Journal
+Sustainable product design through topology optimization|AKMR|MEF-11|2024|Conference
+Performance evaluation of photovoltaic-thermal collectors|MAS|MEF-12|2025|Journal
+Exergy analysis of organic Rankine cycles|MMR|MEF-13|2023|Journal
+Nanofluid cooling for electronic devices|NUC|MEF-14|2024|Conference
+Wear reduction in tribological coatings|SKD|MEF-15|2022|Journal
+Adaptive control for CNC machining systems|MAU|MEF-16|2023|Conference
+Robust control design for active suspension systems|AHA|MEF-17|2024|Journal
+Sensor fusion methods for autonomous robots|IHM|MEF-18|2025|Journal
+Production scheduling in flexible manufacturing systems|MMAW|MEF-19|2023|Conference
+Ultrasonic welding optimization of polymer-metal joints|MAKM|MEF-20|2024|Journal
+Sound absorption materials for architectural acoustics|NAC|MEF-21|2022|Journal
+Dynamic modeling of electric vehicle drivetrain|SMA|MEF-22|2025|Journal
+Multi-objective optimization of supply chains|KAI|MEF-23|2024|Conference
+Stress analysis of composite beams under impact loading|MHK2|MEF-24|2023|Journal
+Thermal management of lithium-ion battery packs|JUA|MEF-25|2025|Journal
+Numerical modeling of blood flow in arteries|AKBI|MEF-26|2024|Journal
+Fault-tolerant control in process industry|MAQK|MEF-27|2023|Conference
+Techno-economic assessment of green hydrogen production|RNC|MEF-28|2025|Journal
+Air pollution mitigation using biochar filters|MHRK|MEF-29|2024|Journal
+Electrokinetic mixing in microreactors|SSU|MEF-30|2023|Journal
+Topology optimization of load-bearing structures|ANI|MEF-31|2025|Conference
+Heat transfer enhancement in cryogenic storage|FMR|MEF-32|2024|Journal
+Wind turbine blade design for low-speed sites|MSUC|MEF-33|2023|Conference
+Recycled polymer composites for lightweight structures|RAS|MEF-34|2024|Journal
+Seepage analysis in hydraulic reservoirs|MAHB|MEF-35|2023|Journal
+Experimental evaluation of solar air heaters|IMR|MEF-36|2025|Journal
+Hybrid renewable microgrid design for rural communities|MNA|MEF-37|2024|Conference
+Additive manufacturing process optimization|AUC|MEF-38|2023|Journal
+Vibration damping in high-rise buildings|MFH|MEF-39|2024|Journal
+Finite element modeling of crashworthiness|TAH|MEF-40|2025|Conference
+Life-cycle assessment of sustainable transportation|MSH|MEF-41|2024|Journal
+Intelligent control for autonomous material handling|SAC|MEF-42|2023|Journal
+Electroactive polymer actuators for smart structures|RMHK|MEF-43|2024|Journal
+Energy efficiency measures for HVAC systems|MAR2|MEF-44|2022|Conference
+Design and simulation of offshore wind farms|NRS|MEF-45|2025|Journal
+Structural health monitoring using fiber optic sensors|MMZ|MEF-46|2024|Journal
+Biomechanical assessment of wearable exoskeletons|AKSU|MEF-47|2023|Journal
+Hybrid turbulence modeling for turbomachinery|SRI|MEF-48|2024|Conference
+High strength alloys for aerospace applications|MJU|MEF-49|2025|Journal
+Synthesis of carbon nanotube-reinforced composites|ABHK|MEF-50|2024|Journal
+Intelligent process control for manufacturing automation|KSB|MEF-51|2023|Conference

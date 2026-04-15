@@ -1,2 +1,52 @@
 FACULTY_ID|FULL_NAME|SHORT_NAME|DESIGNATION|RESEARCH_AREA|PUB_COUNT
 MEF-01|Dr. Md. Hasan khan|MHK|Professor|Heat Transfer|0
+MEF-02|Dr. A. K. M. Fazlul Haque|AKF|Professor|Fluid Mechanics|38
+MEF-03|Dr. Md. Alamgir Hossain|MAH|Professor|Energy Systems|45
+MEF-04|Dr. Md. A. Rahman|MAR|Associate Professor|Heat Transfer|42
+MEF-05|Dr. M. A. Ali|MAA|Associate Professor|Manufacturing Systems|27
+MEF-06|Dr. S. M. Mahbubur Rahman|SMMR|Associate Professor|Computational Fluid Dynamics|32
+MEF-07|Dr. A. B. M. S. Ali|ABM|Assistant Professor|Manufacturing Automation|19
+MEF-08|Dr. M. S. Islam|MSI|Professor|Renewable Energy|44
+MEF-09|Dr. Firoz Ahmed|FAH|Associate Professor|Robotics & Automation|22
+MEF-10|Dr. K. M. A. Hossain|KMAH|Professor|Materials Engineering|50
+MEF-11|Dr. A. K. M. M. Rahman|AKMR|Associate Professor|Sustainable Design|21
+MEF-12|Dr. M. A. Salam|MAS|Professor|Renewable Energy|47
+MEF-13|Dr. M. M. Rahman|MMR|Assistant Professor|Thermodynamics|15
+MEF-14|Dr. N. U. Chowdhury|NUC|Assistant Professor|Nanotechnology|12
+MEF-15|Dr. S. K. Das|SKD|Associate Professor|Tribology|29
+MEF-16|Dr. M. A. A. Uddin|MAU|Assistant Professor|CAD/CAM|14
+MEF-17|Dr. A. H. M. S. Amin|AHA|Associate Professor|Control Systems|26
+MEF-18|Dr. I. H. Mondal|IHM|Assistant Professor|Mechatronics|17
+MEF-19|Dr. M. M. A. Wahid|MMAW|Professor|Industrial Engineering|35
+MEF-20|Dr. M. A. K. Mollah|MAKM|Associate Professor|Materials Processing|24
+MEF-21|Dr. N. A. Chowdhury|NAC|Assistant Professor|Acoustics|13
+MEF-22|Dr. S. M. Abdullah|SMA|Associate Professor|Vehicle Dynamics|30
+MEF-23|Dr. K. A. Islam|KAI|Professor|Systems Optimization|41
+MEF-24|Dr. M. H. Kabir|MHK2|Assistant Professor|Applied Mechanics|11
+MEF-25|Dr. J. U. Ahmed|JUA|Professor|Energy Storage|44
+MEF-26|Dr. A. K. B. M. A. Islam|AKBI|Associate Professor|Biofluid Mechanics|23
+MEF-27|Dr. M. A. Q. Khan|MAQK|Assistant Professor|Process Control|10
+MEF-28|Dr. R. N. Chowdhury|RNC|Professor|Hydrogen Energy|39
+MEF-29|Dr. M. H. R. Khan|MHRK|Associate Professor|Environmental Engineering|31
+MEF-30|Dr. S. S. Uddin|SSU|Assistant Professor|Microfluidics|9
+MEF-31|Dr. A. N. Islam|ANI|Professor|Structural Optimization|36
+MEF-32|Dr. F. M. Rahman|FMR|Associate Professor|Cryogenics|28
+MEF-33|Dr. M. S. U. Chowdhury|MSUC|Assistant Professor|Wind Energy|14
+MEF-34|Dr. R. A. Sarker|RAS|Professor|Sustainable Materials|37
+MEF-35|Dr. M. A. H. Bhuiyan|MAHB|Associate Professor|Hydraulics|29
+MEF-36|Dr. I. M. Rahman|IMR|Assistant Professor|Thermal Sciences|12
+MEF-37|Dr. M. N. Alam|MNA|Professor|Renewable Power Systems|46
+MEF-38|Dr. A. U. Chowdhury|AUC|Associate Professor|Advanced Manufacturing|33
+MEF-39|Dr. M. F. Hossain|MFH|Assistant Professor|Structural Analysis|15
+MEF-40|Dr. T. A. Halim|TAH|Associate Professor|Computational Mechanics|25
+MEF-41|Dr. M. S. Hossain|MSH|Professor|Sustainable Transport|42
+MEF-42|Dr. S. A. Chowdhury|SAC|Assistant Professor|Automation|13
+MEF-43|Dr. R. M. H. Khan|RMHK|Associate Professor|Smart Materials|27
+MEF-44|Dr. M. A. Rahman|MAR2|Assistant Professor|Energy Conservation|11
+MEF-45|Dr. N. R. Sarker|NRS|Professor|Renewable Systems|38
+MEF-46|Dr. M. M. Zakir|MMZ|Associate Professor|Structural Health Monitoring|18
+MEF-47|Dr. A. K. M. S. Ula|AKSU|Assistant Professor|Biomechanics|16
+MEF-48|Dr. S. R. Islam|SRI|Associate Professor|Computational Fluid Dynamics|20
+MEF-49|Dr. M. J. Uddin|MJU|Professor|High Performance Materials|43
+MEF-50|Dr. A. B. M. H. R. Karim|ABHK|Assistant Professor|Nano Materials|12
+MEF-51|Dr. K. S. Basher|KSB|Associate Professor|Industrial Automation|29
